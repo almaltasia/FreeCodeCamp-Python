@@ -13,13 +13,13 @@ cat_top = '(\'.\')__/'
 cat_bottom = '    //\\\\'
 
 space = ' '
-people_spacer = space * 8
+people_spacer = space * 8 # using * is mean repeating string
 family_spacer = space * 4
 cat_spacer = space * 10
 
 # People photo
-print(people_spacer + frame + '=============' + frame)
-print(people_spacer + frame, person_face, person_face, frame)
+print(people_spacer + frame + '=============' + frame) # using + is mean Concatenating Strings
+print(people_spacer + frame, person_face, person_face, frame) # using , is mean 
 print(people_spacer + frame, person_arms, person_arms, frame)
 print(people_spacer + frame, person_legs, person_legs, frame)
 print(people_spacer + frame + '=============' + frame + '\n')
